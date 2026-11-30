@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.2.1
+
+- Test all six crates with Rust `1.100.1`; keep the MSRV at `1.90.0`.
+- Refresh the workspace, fuzzing, and tool lockfiles, including `sha2 0.11.3`,
+  `blake3 1.8.8`, `bytes 1.12.2`, and `arrayvec 0.7.9`.
+- Update CI dependency-policy checks to `cargo-deny 0.22.2`.
+- Remove the unused-dependency warning when packaging the crypto adapter
+  without hash features. Its comparison feature forwarding is unchanged.
+
 ## 2.2.0
 
 - Add bounded, allocation-fallible owned and borrowed UTF-8 constructors to

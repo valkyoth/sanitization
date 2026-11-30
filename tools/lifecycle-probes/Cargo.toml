@@ -7,5 +7,5 @@ publish = false
 [workspace]
 
 [dev-dependencies]
-sanitization = { version = "2.2.0", path = "../../crates/sanitization", features = ["alloc"] }
-sanitization-secrecy = { version = "2.2.0", path = "../../crates/sanitization-secrecy", default-features = false }
+sanitization = { version = "2.2.1", path = "../../crates/sanitization", features = ["alloc"] }
+sanitization-secrecy = { version = "2.2.1", path = "../../crates/sanitization-secrecy", default-features = false }

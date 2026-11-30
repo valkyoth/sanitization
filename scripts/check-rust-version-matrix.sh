@@ -17,6 +17,7 @@ toolchains=(
     1.99.0
     1.99.1
     1.100.0
+    1.100.1
 )
 
 for toolchain in "${toolchains[@]}"; do

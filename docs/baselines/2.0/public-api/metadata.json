@@ -32,7 +32,7 @@
       "sha256": "9abebf048a88b01bcb078a4b0548cd27019b9216aa2118a5eeb43742c981d841"
     }
   },
-  "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
   "schema_version": 1,
   "source_checkpoint": "docs/baselines/2.0/current-source-api.json",
   "tool": "cargo-public-api 0.52.0"

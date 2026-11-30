@@ -12,11 +12,11 @@ dependencies = [
 
 [[package]]
 name = "sanitization"
-version = "2.2.0"
+version = "2.2.1"
 
 [[package]]
 name = "sanitization-secrecy"
-version = "2.2.0"
+version = "2.2.1"
 dependencies = [
  "sanitization",
 ]
