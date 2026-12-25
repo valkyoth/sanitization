@@ -83,7 +83,7 @@ scripts/verify-2.0-api-freeze.py
 if cargo public-api --version >/dev/null 2>&1; then
     scripts/capture-2.0-public-api.py
 else
-    printf 'skipping semantic public API check; cargo-public-api 0.52.0 is not installed\n'
+    printf 'skipping semantic public API check; cargo-public-api 0.53.0 is not installed\n'
 fi
 scripts/verify-leakage-smoke.sh
 scripts/verify-loom.sh

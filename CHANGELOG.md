@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.2.2
+
+- Pin Rust `1.101.0` for development and CI while retaining the `1.90.0` MSRV.
+- Refresh all nine lockfiles and update the optional Serde and BLAKE3
+  requirements to `1.0.230` and `1.8.9`, respectively.
+- Update rustup installer pins to `1.29.4`, Kani CI to `0.69.0`,
+  cargo-deny to `0.22.3`, and cargo-public-api to `0.53.0`.
+
 ## 2.2.1
 
 - Test all six crates with Rust `1.100.1`; keep the MSRV at `1.90.0`.

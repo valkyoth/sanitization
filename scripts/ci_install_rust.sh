@@ -42,7 +42,7 @@ add_ci_cargo_wrapper() {
 }
 
 install_rustup() {
-    rustup_init_version='1.29.3'
+    rustup_init_version='1.29.4'
 
     case "$(uname -s)" in
         MINGW* | MSYS* | CYGWIN*)
@@ -53,11 +53,11 @@ install_rustup() {
             case "$(uname -m)" in
                 x86_64 | amd64)
                     rustup_target='x86_64-unknown-linux-gnu'
-                    rustup_sha256='b1c8cb14e30889e7e2999e6b69e62d9e9b9ffc0f4df8180564d306d9680e6c55'
+                    rustup_sha256='dd881cd289f588cae10e098b675fe77e2dc66cba7246a2ef2381f33a0f363c13'
                     ;;
                 aarch64 | arm64)
                     rustup_target='aarch64-unknown-linux-gnu'
-                    rustup_sha256='9f608c142e0e38a78957d0661ba1dfaf0b6fb37184cfaa4b9a0aa57af6184282'
+                    rustup_sha256='62688ed6e38d7331725d3d7d6029811188350be85d74f07f6edf22929a8a9125'
                     ;;
                 *)
                     echo "ci rust: unsupported Linux architecture: $(uname -m)" >&2
@@ -69,11 +69,11 @@ install_rustup() {
             case "$(uname -m)" in
                 x86_64 | amd64)
                     rustup_target='x86_64-apple-darwin'
-                    rustup_sha256='bc107f1fb0228de7fa32413c89c1b305cea9cd256e94b01150cd054128145429'
+                    rustup_sha256='f97e49b1b02ec47930267463c8f1167971e1cef8b664ef98eabb891cdd420d40'
                     ;;
                 aarch64 | arm64)
                     rustup_target='aarch64-apple-darwin'
-                    rustup_sha256='63752a1919a3a4793173ec70f8f212621a7ce38ba6a246095984482f4de20f9f'
+                    rustup_sha256='217d1f3386b158fa54c14e234bf59b060abfb955d511e2603e94ace0467796f8'
                     ;;
                 *)
                     echo "ci rust: unsupported macOS architecture: $(uname -m)" >&2

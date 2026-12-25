@@ -49,8 +49,8 @@ parser.add_argument("--write", action="store_true")
 arguments = parser.parse_args()
 
 tool_version = capture(["cargo", "public-api", "--version"]).strip()
-if tool_version != "cargo-public-api 0.52.0":
-    fail(f"expected cargo-public-api 0.52.0, found {tool_version}")
+if tool_version != "cargo-public-api 0.53.0":
+    fail(f"expected cargo-public-api 0.53.0, found {tool_version}")
 
 snapshots: dict[str, str] = {}
 for package in PACKAGES:
