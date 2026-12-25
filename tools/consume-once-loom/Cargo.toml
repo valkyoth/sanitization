@@ -6,5 +6,5 @@ publish = false
 
 [workspace]
 
-[dependencies]
+[dev-dependencies]
 loom = "0.7"

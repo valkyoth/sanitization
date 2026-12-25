@@ -5,14 +5,15 @@ root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 tmpdir="$(mktemp -d)"
 trap 'rm -rf "$tmpdir"' EXIT
 
-if rg -n 'unwrap_u8|strict-ct|ct::Secret::new' \
-    "${root}/crates" \
-    "${root}/tools" \
-    "${root}/.github" \
-    --glob '*.rs' \
-    --glob 'Cargo.toml'
+if grep -rnE --exclude-dir=target --include='*.rs' --include='Cargo.toml' \
+    'unwrap_u8|strict-ct|ct::Secret::new' \
+    "${root}/crates" "${root}/tools" "${root}/.github"
 then
     printf 'legacy CT extraction or feature naming remains in active code\n' >&2
+    exit 1
+elif [ "$?" -ne 1 ]; then
+    # Only grep status 1 means the scan completed without matches.
+    printf 'legacy CT source scan failed\n' >&2
     exit 1
 fi
 

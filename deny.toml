@@ -2,6 +2,8 @@
 all-features = true
 
 [licenses]
+# The Loom and downstream migration fixtures use test-only dependencies.
+include-dev = true
 allow = [
     "Apache-2.0",
     "Apache-2.0 WITH LLVM-exception",
